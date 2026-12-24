@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" style="max-width:100%;height:auto" role="img" aria-labelledby="title description" preserveAspectRatio="xMidYMid meet">
 <title id="title">Строки кода за 30 дней</title>
-<desc id="description">Добавлено 106757, удалено 28319 строк исходного кода.</desc>
+<desc id="description">Добавлено 84767, удалено 21903 строк исходного кода.</desc>
 <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2328; }
 .surface { fill: #ffffff; stroke: #d0d7de; }
 .title { font-size: 21px; font-weight: 650; }
@@ -37,8 +37,8 @@
 }</style>
 <rect class="surface" x="1" y="1" width="718" height="258" rx="12" />
 <text class="title" x="28" y="38">Строки кода</text>
-<text class="metric added-text" x="28" y="64">добавлено +106 757</text>
-<text class="metric deleted-text" x="210" y="64">удалено −28 319</text>
+<text class="metric added-text" x="28" y="64">добавлено +84 767</text>
+<text class="metric deleted-text" x="210" y="64">удалено −21 903</text>
 <text class="label muted" x="696" y="80" text-anchor="end">строк/день</text>
 <line class="grid" x1="54" y1="88" x2="696" y2="88" />
 <text class="muted" font-size="10" x="46" y="91.5" text-anchor="end">17 007</text>
@@ -50,68 +50,68 @@
 <text class="muted" font-size="10" x="46" y="183" text-anchor="end">4 252</text>
 <line class="grid" x1="54" y1="210" x2="696" y2="210" />
 <text class="muted" font-size="10" x="46" y="213.5" text-anchor="end">0</text>
-<polyline class="added-line" points="54,115.67 76.14,143.97 98.28,88 120.41,176.79 142.55,183.54 164.69,177.2 186.83,196.09 208.97,188.71 231.1,205.39 253.24,210 275.38,210 297.52,210 319.66,210 341.79,210 363.93,210 386.07,210 408.21,210 430.34,210 452.48,200.87 474.62,197.92 496.76,137.11 518.9,140.48 541.03,112.1 563.17,176.47 585.31,207.18 607.45,170.38 629.59,210 651.72,210 673.86,196.31 696,210" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" />
-<polyline class="deleted-line" points="54,178.03 76.14,194.71 98.28,208.09 120.41,195.48 142.55,197.5 164.69,194.2 186.83,204.43 208.97,189.05 231.1,208.57 253.24,210 275.38,210 297.52,210 319.66,210 341.79,210 363.93,210 386.07,210 408.21,210 430.34,210 452.48,208.08 474.62,207.89 496.76,202.45 518.9,202.42 541.03,153.96 563.17,207.7 585.31,209.51 607.45,208.43 629.59,210 651.72,210 673.86,206.34 696,210" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" />
-<circle class="added-marker" cx="54" cy="115.67" r="2.4"><title>2026-11-23: 13150</title></circle>
-<circle class="added-marker" cx="76.14" cy="143.97" r="2.4"><title>2026-11-24: 9205</title></circle>
-<circle class="added-marker" cx="98.28" cy="88" r="2.4"><title>2026-11-25: 17007</title></circle>
-<circle class="added-marker" cx="120.41" cy="176.79" r="2.4"><title>2026-11-26: 4630</title></circle>
-<circle class="added-marker" cx="142.55" cy="183.54" r="2.4"><title>2026-11-27: 3688</title></circle>
-<circle class="added-marker" cx="164.69" cy="177.2" r="2.4"><title>2026-11-28: 4573</title></circle>
-<circle class="added-marker" cx="186.83" cy="196.09" r="2.4"><title>2026-11-29: 1939</title></circle>
-<circle class="added-marker" cx="208.97" cy="188.71" r="2.4"><title>2026-11-30: 2968</title></circle>
-<circle class="added-marker" cx="231.1" cy="205.39" r="2.4"><title>2026-12-01: 642</title></circle>
-<circle class="added-marker" cx="253.24" cy="210" r="2.4"><title>2026-12-02: 0</title></circle>
-<circle class="added-marker" cx="275.38" cy="210" r="2.4"><title>2026-12-03: 0</title></circle>
-<circle class="added-marker" cx="297.52" cy="210" r="2.4"><title>2026-12-04: 0</title></circle>
-<circle class="added-marker" cx="319.66" cy="210" r="2.4"><title>2026-12-05: 0</title></circle>
-<circle class="added-marker" cx="341.79" cy="210" r="2.4"><title>2026-12-06: 0</title></circle>
-<circle class="added-marker" cx="363.93" cy="210" r="2.4"><title>2026-12-07: 0</title></circle>
-<circle class="added-marker" cx="386.07" cy="210" r="2.4"><title>2026-12-08: 0</title></circle>
-<circle class="added-marker" cx="408.21" cy="210" r="2.4"><title>2026-12-09: 0</title></circle>
-<circle class="added-marker" cx="430.34" cy="210" r="2.4"><title>2026-12-10: 0</title></circle>
-<circle class="added-marker" cx="452.48" cy="200.87" r="2.4"><title>2026-12-11: 1273</title></circle>
-<circle class="added-marker" cx="474.62" cy="197.92" r="2.4"><title>2026-12-12: 1684</title></circle>
-<circle class="added-marker" cx="496.76" cy="137.11" r="2.4"><title>2026-12-13: 10161</title></circle>
-<circle class="added-marker" cx="518.9" cy="140.48" r="2.4"><title>2026-12-14: 9691</title></circle>
-<circle class="added-marker" cx="541.03" cy="112.1" r="2.4"><title>2026-12-15: 13648</title></circle>
-<circle class="added-marker" cx="563.17" cy="176.47" r="2.4"><title>2026-12-16: 4674</title></circle>
-<circle class="added-marker" cx="585.31" cy="207.18" r="2.4"><title>2026-12-17: 393</title></circle>
-<circle class="added-marker" cx="607.45" cy="170.38" r="2.4"><title>2026-12-18: 5523</title></circle>
-<circle class="added-marker" cx="629.59" cy="210" r="2.4"><title>2026-12-19: 0</title></circle>
-<circle class="added-marker" cx="651.72" cy="210" r="2.4"><title>2026-12-20: 0</title></circle>
-<circle class="added-marker" cx="673.86" cy="196.31" r="2.4"><title>2026-12-21: 1908</title></circle>
-<circle class="added-marker" cx="696" cy="210" r="2.4"><title>2026-12-22: 0</title></circle>
-<circle class="deleted-marker" cx="54" cy="178.03" r="2.4"><title>2026-11-23: 4457</title></circle>
-<circle class="deleted-marker" cx="76.14" cy="194.71" r="2.4"><title>2026-11-24: 2131</title></circle>
-<circle class="deleted-marker" cx="98.28" cy="208.09" r="2.4"><title>2026-11-25: 266</title></circle>
-<circle class="deleted-marker" cx="120.41" cy="195.48" r="2.4"><title>2026-11-26: 2024</title></circle>
-<circle class="deleted-marker" cx="142.55" cy="197.5" r="2.4"><title>2026-11-27: 1742</title></circle>
-<circle class="deleted-marker" cx="164.69" cy="194.2" r="2.4"><title>2026-11-28: 2203</title></circle>
-<circle class="deleted-marker" cx="186.83" cy="204.43" r="2.4"><title>2026-11-29: 776</title></circle>
-<circle class="deleted-marker" cx="208.97" cy="189.05" r="2.4"><title>2026-11-30: 2920</title></circle>
-<circle class="deleted-marker" cx="231.1" cy="208.57" r="2.4"><title>2026-12-01: 199</title></circle>
-<circle class="deleted-marker" cx="253.24" cy="210" r="2.4"><title>2026-12-02: 0</title></circle>
-<circle class="deleted-marker" cx="275.38" cy="210" r="2.4"><title>2026-12-03: 0</title></circle>
-<circle class="deleted-marker" cx="297.52" cy="210" r="2.4"><title>2026-12-04: 0</title></circle>
-<circle class="deleted-marker" cx="319.66" cy="210" r="2.4"><title>2026-12-05: 0</title></circle>
-<circle class="deleted-marker" cx="341.79" cy="210" r="2.4"><title>2026-12-06: 0</title></circle>
-<circle class="deleted-marker" cx="363.93" cy="210" r="2.4"><title>2026-12-07: 0</title></circle>
-<circle class="deleted-marker" cx="386.07" cy="210" r="2.4"><title>2026-12-08: 0</title></circle>
-<circle class="deleted-marker" cx="408.21" cy="210" r="2.4"><title>2026-12-09: 0</title></circle>
-<circle class="deleted-marker" cx="430.34" cy="210" r="2.4"><title>2026-12-10: 0</title></circle>
-<circle class="deleted-marker" cx="452.48" cy="208.08" r="2.4"><title>2026-12-11: 267</title></circle>
-<circle class="deleted-marker" cx="474.62" cy="207.89" r="2.4"><title>2026-12-12: 294</title></circle>
-<circle class="deleted-marker" cx="496.76" cy="202.45" r="2.4"><title>2026-12-13: 1053</title></circle>
-<circle class="deleted-marker" cx="518.9" cy="202.42" r="2.4"><title>2026-12-14: 1057</title></circle>
-<circle class="deleted-marker" cx="541.03" cy="153.96" r="2.4"><title>2026-12-15: 7812</title></circle>
-<circle class="deleted-marker" cx="563.17" cy="207.7" r="2.4"><title>2026-12-16: 320</title></circle>
-<circle class="deleted-marker" cx="585.31" cy="209.51" r="2.4"><title>2026-12-17: 69</title></circle>
-<circle class="deleted-marker" cx="607.45" cy="208.43" r="2.4"><title>2026-12-18: 219</title></circle>
-<circle class="deleted-marker" cx="629.59" cy="210" r="2.4"><title>2026-12-19: 0</title></circle>
-<circle class="deleted-marker" cx="651.72" cy="210" r="2.4"><title>2026-12-20: 0</title></circle>
-<circle class="deleted-marker" cx="673.86" cy="206.34" r="2.4"><title>2026-12-21: 510</title></circle>
-<circle class="deleted-marker" cx="696" cy="210" r="2.4"><title>2026-12-22: 0</title></circle>
-<text class="label muted" x="54" y="238">23.11.2026</text>
-<text class="label muted" x="696" y="238" text-anchor="end">22.12.2026</text>
+<polyline class="added-line" points="54,88 76.14,176.79 98.28,183.54 120.41,177.2 142.55,196.09 164.69,188.71 186.83,205.39 208.97,210 231.1,210 253.24,210 275.38,210 297.52,210 319.66,210 341.79,210 363.93,210 386.07,210 408.21,200.87 430.34,197.92 452.48,137.11 474.62,140.48 496.76,112.1 518.9,176.47 541.03,207.18 563.17,170.38 585.31,210 607.45,210 629.59,196.31 651.72,207.4 673.86,209.99 696,210" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" />
+<polyline class="deleted-line" points="54,208.09 76.14,195.48 98.28,197.5 120.41,194.2 142.55,204.43 164.69,189.05 186.83,208.57 208.97,210 231.1,210 253.24,210 275.38,210 297.52,210 319.66,210 341.79,210 363.93,210 386.07,210 408.21,208.08 430.34,207.89 452.48,202.45 474.62,202.42 496.76,153.96 518.9,207.7 541.03,209.51 563.17,208.43 585.31,210 607.45,210 629.59,206.34 651.72,208.87 673.86,209.9 696,210" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" />
+<circle class="added-marker" cx="54" cy="88" r="2.4"><title>2026-11-25: 17007</title></circle>
+<circle class="added-marker" cx="76.14" cy="176.79" r="2.4"><title>2026-11-26: 4630</title></circle>
+<circle class="added-marker" cx="98.28" cy="183.54" r="2.4"><title>2026-11-27: 3688</title></circle>
+<circle class="added-marker" cx="120.41" cy="177.2" r="2.4"><title>2026-11-28: 4573</title></circle>
+<circle class="added-marker" cx="142.55" cy="196.09" r="2.4"><title>2026-11-29: 1939</title></circle>
+<circle class="added-marker" cx="164.69" cy="188.71" r="2.4"><title>2026-11-30: 2968</title></circle>
+<circle class="added-marker" cx="186.83" cy="205.39" r="2.4"><title>2026-12-01: 642</title></circle>
+<circle class="added-marker" cx="208.97" cy="210" r="2.4"><title>2026-12-02: 0</title></circle>
+<circle class="added-marker" cx="231.1" cy="210" r="2.4"><title>2026-12-03: 0</title></circle>
+<circle class="added-marker" cx="253.24" cy="210" r="2.4"><title>2026-12-04: 0</title></circle>
+<circle class="added-marker" cx="275.38" cy="210" r="2.4"><title>2026-12-05: 0</title></circle>
+<circle class="added-marker" cx="297.52" cy="210" r="2.4"><title>2026-12-06: 0</title></circle>
+<circle class="added-marker" cx="319.66" cy="210" r="2.4"><title>2026-12-07: 0</title></circle>
+<circle class="added-marker" cx="341.79" cy="210" r="2.4"><title>2026-12-08: 0</title></circle>
+<circle class="added-marker" cx="363.93" cy="210" r="2.4"><title>2026-12-09: 0</title></circle>
+<circle class="added-marker" cx="386.07" cy="210" r="2.4"><title>2026-12-10: 0</title></circle>
+<circle class="added-marker" cx="408.21" cy="200.87" r="2.4"><title>2026-12-11: 1273</title></circle>
+<circle class="added-marker" cx="430.34" cy="197.92" r="2.4"><title>2026-12-12: 1684</title></circle>
+<circle class="added-marker" cx="452.48" cy="137.11" r="2.4"><title>2026-12-13: 10161</title></circle>
+<circle class="added-marker" cx="474.62" cy="140.48" r="2.4"><title>2026-12-14: 9691</title></circle>
+<circle class="added-marker" cx="496.76" cy="112.1" r="2.4"><title>2026-12-15: 13648</title></circle>
+<circle class="added-marker" cx="518.9" cy="176.47" r="2.4"><title>2026-12-16: 4674</title></circle>
+<circle class="added-marker" cx="541.03" cy="207.18" r="2.4"><title>2026-12-17: 393</title></circle>
+<circle class="added-marker" cx="563.17" cy="170.38" r="2.4"><title>2026-12-18: 5523</title></circle>
+<circle class="added-marker" cx="585.31" cy="210" r="2.4"><title>2026-12-19: 0</title></circle>
+<circle class="added-marker" cx="607.45" cy="210" r="2.4"><title>2026-12-20: 0</title></circle>
+<circle class="added-marker" cx="629.59" cy="196.31" r="2.4"><title>2026-12-21: 1908</title></circle>
+<circle class="added-marker" cx="651.72" cy="207.4" r="2.4"><title>2026-12-22: 363</title></circle>
+<circle class="added-marker" cx="673.86" cy="209.99" r="2.4"><title>2026-12-23: 2</title></circle>
+<circle class="added-marker" cx="696" cy="210" r="2.4"><title>2026-12-24: 0</title></circle>
+<circle class="deleted-marker" cx="54" cy="208.09" r="2.4"><title>2026-11-25: 266</title></circle>
+<circle class="deleted-marker" cx="76.14" cy="195.48" r="2.4"><title>2026-11-26: 2024</title></circle>
+<circle class="deleted-marker" cx="98.28" cy="197.5" r="2.4"><title>2026-11-27: 1742</title></circle>
+<circle class="deleted-marker" cx="120.41" cy="194.2" r="2.4"><title>2026-11-28: 2203</title></circle>
+<circle class="deleted-marker" cx="142.55" cy="204.43" r="2.4"><title>2026-11-29: 776</title></circle>
+<circle class="deleted-marker" cx="164.69" cy="189.05" r="2.4"><title>2026-11-30: 2920</title></circle>
+<circle class="deleted-marker" cx="186.83" cy="208.57" r="2.4"><title>2026-12-01: 199</title></circle>
+<circle class="deleted-marker" cx="208.97" cy="210" r="2.4"><title>2026-12-02: 0</title></circle>
+<circle class="deleted-marker" cx="231.1" cy="210" r="2.4"><title>2026-12-03: 0</title></circle>
+<circle class="deleted-marker" cx="253.24" cy="210" r="2.4"><title>2026-12-04: 0</title></circle>
+<circle class="deleted-marker" cx="275.38" cy="210" r="2.4"><title>2026-12-05: 0</title></circle>
+<circle class="deleted-marker" cx="297.52" cy="210" r="2.4"><title>2026-12-06: 0</title></circle>
+<circle class="deleted-marker" cx="319.66" cy="210" r="2.4"><title>2026-12-07: 0</title></circle>
+<circle class="deleted-marker" cx="341.79" cy="210" r="2.4"><title>2026-12-08: 0</title></circle>
+<circle class="deleted-marker" cx="363.93" cy="210" r="2.4"><title>2026-12-09: 0</title></circle>
+<circle class="deleted-marker" cx="386.07" cy="210" r="2.4"><title>2026-12-10: 0</title></circle>
+<circle class="deleted-marker" cx="408.21" cy="208.08" r="2.4"><title>2026-12-11: 267</title></circle>
+<circle class="deleted-marker" cx="430.34" cy="207.89" r="2.4"><title>2026-12-12: 294</title></circle>
+<circle class="deleted-marker" cx="452.48" cy="202.45" r="2.4"><title>2026-12-13: 1053</title></circle>
+<circle class="deleted-marker" cx="474.62" cy="202.42" r="2.4"><title>2026-12-14: 1057</title></circle>
+<circle class="deleted-marker" cx="496.76" cy="153.96" r="2.4"><title>2026-12-15: 7812</title></circle>
+<circle class="deleted-marker" cx="518.9" cy="207.7" r="2.4"><title>2026-12-16: 320</title></circle>
+<circle class="deleted-marker" cx="541.03" cy="209.51" r="2.4"><title>2026-12-17: 69</title></circle>
+<circle class="deleted-marker" cx="563.17" cy="208.43" r="2.4"><title>2026-12-18: 219</title></circle>
+<circle class="deleted-marker" cx="585.31" cy="210" r="2.4"><title>2026-12-19: 0</title></circle>
+<circle class="deleted-marker" cx="607.45" cy="210" r="2.4"><title>2026-12-20: 0</title></circle>
+<circle class="deleted-marker" cx="629.59" cy="206.34" r="2.4"><title>2026-12-21: 510</title></circle>
+<circle class="deleted-marker" cx="651.72" cy="208.87" r="2.4"><title>2026-12-22: 158</title></circle>
+<circle class="deleted-marker" cx="673.86" cy="209.9" r="2.4"><title>2026-12-23: 14</title></circle>
+<circle class="deleted-marker" cx="696" cy="210" r="2.4"><title>2026-12-24: 0</title></circle>
+<text class="label muted" x="54" y="238">25.11.2026</text>
+<text class="label muted" x="696" y="238" text-anchor="end">24.12.2026</text>
 </svg>
