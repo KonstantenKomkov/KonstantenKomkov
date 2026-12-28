@@ -9,27 +9,27 @@
 <details>
 <summary><strong>Последние 7 дней</strong></summary>
 
-![Коммиты за 7 дней](generated/commits-7.svg?v=80995ed42b7d)
+![Коммиты за 7 дней](generated/commits-7.svg?v=cee9e5731e2f)
 
-![Строки кода за 7 дней](generated/lines-7.svg?v=e47ccb228b9c)
+![Строки кода за 7 дней](generated/lines-7.svg?v=06d314c3a795)
 
 </details>
 
 <details open>
 <summary><strong>Последние 30 дней</strong></summary>
 
-![Коммиты за 30 дней](generated/commits-30.svg?v=68ae68306c43)
+![Коммиты за 30 дней](generated/commits-30.svg?v=dbe9eeed879a)
 
-![Строки кода за 30 дней](generated/lines-30.svg?v=023d33880a93)
+![Строки кода за 30 дней](generated/lines-30.svg?v=9d8539d433cc)
 
 </details>
 
 <details>
 <summary><strong>Последние 365 дней</strong></summary>
 
-![Коммиты за 365 дней](generated/commits-365.svg?v=e709f55a86d1)
+![Коммиты за 365 дней](generated/commits-365.svg?v=9976ce91c5a9)
 
-![Строки кода за 365 дней](generated/lines-365.svg?v=e8463d35cf66)
+![Строки кода за 365 дней](generated/lines-365.svg?v=1ab7ff69b511)
 
 </details>
 
