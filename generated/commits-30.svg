@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" style="max-width:100%;height:auto" role="img" aria-labelledby="title description" preserveAspectRatio="xMidYMid meet">
 <title id="title">Коммиты за 30 дней</title>
-<desc id="description">Всего 5107 коммитов за выбранный период.</desc>
+<desc id="description">Всего 5648 коммитов за выбранный период.</desc>
 <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2328; }
 .surface { fill: #ffffff; stroke: #d0d7de; }
 .title { font-size: 21px; font-weight: 650; }
@@ -37,7 +37,7 @@
 }</style>
 <rect class="surface" x="1" y="1" width="718" height="258" rx="12" />
 <text class="title" x="28" y="38">Коммиты</text>
-<text class="metric" x="28" y="64">5 107 за 30 дней</text>
+<text class="metric" x="28" y="64">5 648 за 30 дней</text>
 <text class="label muted" x="696" y="80" text-anchor="end">коммитов/день</text>
 <line class="grid" x1="54" y1="88" x2="696" y2="88" />
 <text class="muted" font-size="10" x="46" y="91.5" text-anchor="end">2 070</text>
@@ -49,36 +49,36 @@
 <text class="muted" font-size="10" x="46" y="182.97" text-anchor="end">518</text>
 <line class="grid" x1="54" y1="210" x2="696" y2="210" />
 <text class="muted" font-size="10" x="46" y="213.5" text-anchor="end">0</text>
-<rect class="commit-bar" x="57" y="210" width="15.41" height="0" rx="1"><title>2026-12-02: 0</title></rect>
-<rect class="commit-bar" x="78.4" y="210" width="15.41" height="0" rx="1"><title>2026-12-03: 0</title></rect>
-<rect class="commit-bar" x="99.8" y="210" width="15.41" height="0" rx="1"><title>2026-12-04: 0</title></rect>
-<rect class="commit-bar" x="121.2" y="210" width="15.41" height="0" rx="1"><title>2026-12-05: 0</title></rect>
-<rect class="commit-bar" x="142.6" y="210" width="15.41" height="0" rx="1"><title>2026-12-06: 0</title></rect>
-<rect class="commit-bar" x="164" y="210" width="15.41" height="0" rx="1"><title>2026-12-07: 0</title></rect>
-<rect class="commit-bar" x="185.4" y="210" width="15.41" height="0" rx="1"><title>2026-12-08: 0</title></rect>
-<rect class="commit-bar" x="206.8" y="210" width="15.41" height="0" rx="1"><title>2026-12-09: 0</title></rect>
-<rect class="commit-bar" x="228.2" y="210" width="15.41" height="0" rx="1"><title>2026-12-10: 0</title></rect>
-<rect class="commit-bar" x="249.6" y="208.7" width="15.41" height="1.3" rx="1"><title>2026-12-11: 22</title></rect>
-<rect class="commit-bar" x="271" y="209" width="15.41" height="1" rx="1"><title>2026-12-12: 10</title></rect>
-<rect class="commit-bar" x="292.4" y="208.41" width="15.41" height="1.59" rx="1"><title>2026-12-13: 27</title></rect>
-<rect class="commit-bar" x="313.8" y="209" width="15.41" height="1" rx="1"><title>2026-12-14: 11</title></rect>
-<rect class="commit-bar" x="335.2" y="207.35" width="15.41" height="2.65" rx="1"><title>2026-12-15: 45</title></rect>
-<rect class="commit-bar" x="356.6" y="209" width="15.41" height="1" rx="1"><title>2026-12-16: 9</title></rect>
-<rect class="commit-bar" x="378" y="209" width="15.41" height="1" rx="1"><title>2026-12-17: 10</title></rect>
-<rect class="commit-bar" x="399.4" y="207.58" width="15.41" height="2.42" rx="1"><title>2026-12-18: 41</title></rect>
-<rect class="commit-bar" x="420.8" y="210" width="15.41" height="0" rx="1"><title>2026-12-19: 0</title></rect>
-<rect class="commit-bar" x="442.2" y="210" width="15.41" height="0" rx="1"><title>2026-12-20: 0</title></rect>
-<rect class="commit-bar" x="463.6" y="206.52" width="15.41" height="3.48" rx="1"><title>2026-12-21: 59</title></rect>
-<rect class="commit-bar" x="485" y="205.58" width="15.41" height="4.42" rx="1"><title>2026-12-22: 75</title></rect>
-<rect class="commit-bar" x="506.4" y="203.63" width="15.41" height="6.37" rx="1"><title>2026-12-23: 108</title></rect>
-<rect class="commit-bar" x="527.8" y="206.94" width="15.41" height="3.06" rx="1"><title>2026-12-24: 52</title></rect>
-<rect class="commit-bar" x="549.2" y="206.99" width="15.41" height="3.01" rx="1"><title>2026-12-25: 51</title></rect>
-<rect class="commit-bar" x="570.6" y="204.52" width="15.41" height="5.48" rx="1"><title>2026-12-26: 93</title></rect>
-<rect class="commit-bar" x="592" y="200.51" width="15.41" height="9.49" rx="1"><title>2026-12-27: 161</title></rect>
-<rect class="commit-bar" x="613.4" y="197.8" width="15.41" height="12.2" rx="1"><title>2026-12-28: 207</title></rect>
-<rect class="commit-bar" x="634.8" y="88" width="15.41" height="122" rx="1"><title>2026-12-29: 2070</title></rect>
-<rect class="commit-bar" x="656.2" y="116.58" width="15.41" height="93.42" rx="1"><title>2026-12-30: 1585</title></rect>
-<rect class="commit-bar" x="677.6" y="182.24" width="15.41" height="27.76" rx="1"><title>2026-12-31: 471</title></rect>
-<text class="label muted" x="54" y="238">02.12.2026</text>
-<text class="label muted" x="696" y="238" text-anchor="end">31.12.2026</text>
+<rect class="commit-bar" x="57" y="210" width="15.41" height="0" rx="1"><title>2026-12-04: 0</title></rect>
+<rect class="commit-bar" x="78.4" y="210" width="15.41" height="0" rx="1"><title>2026-12-05: 0</title></rect>
+<rect class="commit-bar" x="99.8" y="210" width="15.41" height="0" rx="1"><title>2026-12-06: 0</title></rect>
+<rect class="commit-bar" x="121.2" y="210" width="15.41" height="0" rx="1"><title>2026-12-07: 0</title></rect>
+<rect class="commit-bar" x="142.6" y="210" width="15.41" height="0" rx="1"><title>2026-12-08: 0</title></rect>
+<rect class="commit-bar" x="164" y="210" width="15.41" height="0" rx="1"><title>2026-12-09: 0</title></rect>
+<rect class="commit-bar" x="185.4" y="210" width="15.41" height="0" rx="1"><title>2026-12-10: 0</title></rect>
+<rect class="commit-bar" x="206.8" y="208.7" width="15.41" height="1.3" rx="1"><title>2026-12-11: 22</title></rect>
+<rect class="commit-bar" x="228.2" y="209" width="15.41" height="1" rx="1"><title>2026-12-12: 10</title></rect>
+<rect class="commit-bar" x="249.6" y="208.41" width="15.41" height="1.59" rx="1"><title>2026-12-13: 27</title></rect>
+<rect class="commit-bar" x="271" y="209" width="15.41" height="1" rx="1"><title>2026-12-14: 11</title></rect>
+<rect class="commit-bar" x="292.4" y="207.35" width="15.41" height="2.65" rx="1"><title>2026-12-15: 45</title></rect>
+<rect class="commit-bar" x="313.8" y="209" width="15.41" height="1" rx="1"><title>2026-12-16: 9</title></rect>
+<rect class="commit-bar" x="335.2" y="209" width="15.41" height="1" rx="1"><title>2026-12-17: 10</title></rect>
+<rect class="commit-bar" x="356.6" y="207.58" width="15.41" height="2.42" rx="1"><title>2026-12-18: 41</title></rect>
+<rect class="commit-bar" x="378" y="210" width="15.41" height="0" rx="1"><title>2026-12-19: 0</title></rect>
+<rect class="commit-bar" x="399.4" y="210" width="15.41" height="0" rx="1"><title>2026-12-20: 0</title></rect>
+<rect class="commit-bar" x="420.8" y="206.52" width="15.41" height="3.48" rx="1"><title>2026-12-21: 59</title></rect>
+<rect class="commit-bar" x="442.2" y="205.58" width="15.41" height="4.42" rx="1"><title>2026-12-22: 75</title></rect>
+<rect class="commit-bar" x="463.6" y="203.63" width="15.41" height="6.37" rx="1"><title>2026-12-23: 108</title></rect>
+<rect class="commit-bar" x="485" y="206.94" width="15.41" height="3.06" rx="1"><title>2026-12-24: 52</title></rect>
+<rect class="commit-bar" x="506.4" y="206.99" width="15.41" height="3.01" rx="1"><title>2026-12-25: 51</title></rect>
+<rect class="commit-bar" x="527.8" y="204.52" width="15.41" height="5.48" rx="1"><title>2026-12-26: 93</title></rect>
+<rect class="commit-bar" x="549.2" y="200.51" width="15.41" height="9.49" rx="1"><title>2026-12-27: 161</title></rect>
+<rect class="commit-bar" x="570.6" y="197.8" width="15.41" height="12.2" rx="1"><title>2026-12-28: 207</title></rect>
+<rect class="commit-bar" x="592" y="88" width="15.41" height="122" rx="1"><title>2026-12-29: 2070</title></rect>
+<rect class="commit-bar" x="613.4" y="116.58" width="15.41" height="93.42" rx="1"><title>2026-12-30: 1585</title></rect>
+<rect class="commit-bar" x="634.8" y="177.94" width="15.41" height="32.06" rx="1"><title>2026-12-31: 544</title></rect>
+<rect class="commit-bar" x="656.2" y="185.78" width="15.41" height="24.22" rx="1"><title>2027-01-01: 411</title></rect>
+<rect class="commit-bar" x="677.6" y="206.64" width="15.41" height="3.36" rx="1"><title>2027-01-02: 57</title></rect>
+<text class="label muted" x="54" y="238">04.12.2026</text>
+<text class="label muted" x="696" y="238" text-anchor="end">02.01.2027</text>
 </svg>

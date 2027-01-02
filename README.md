@@ -9,30 +9,30 @@
 <details>
 <summary><strong>Последние 7 дней</strong></summary>
 
-![Коммиты за 7 дней](generated/commits-7.svg?v=d4c529251ed1)
+![Коммиты за 7 дней](generated/commits-7.svg?v=0a17bf98a470)
 
-![Строки кода за 7 дней](generated/lines-7.svg?v=7041e2c8d3f5)
+![Строки кода за 7 дней](generated/lines-7.svg?v=50dce13e876d)
 
 </details>
 
 <details open>
 <summary><strong>Последние 30 дней</strong></summary>
 
-![Коммиты за 30 дней](generated/commits-30.svg?v=4c6d16198489)
+![Коммиты за 30 дней](generated/commits-30.svg?v=da6c9b608b25)
 
-![Строки кода за 30 дней](generated/lines-30.svg?v=8130815d37b2)
+![Строки кода за 30 дней](generated/lines-30.svg?v=95893711ba00)
 
 </details>
 
 <details>
 <summary><strong>Последние 365 дней</strong></summary>
 
-![Коммиты за 365 дней](generated/commits-365.svg?v=4e5d9d7968f1)
+![Коммиты за 365 дней](generated/commits-365.svg?v=5e1d65d92a89)
 
-![Строки кода за 365 дней](generated/lines-365.svg?v=7f2083b5f3f4)
+![Строки кода за 365 дней](generated/lines-365.svg?v=afdca6b24730)
 
 </details>
 
 ## Языки и технологии за 365 дней
 
-![Языки и технологии за 365 дней](generated/usage.svg?v=1a53583c1207)
+![Языки и технологии за 365 дней](generated/usage.svg?v=26af0b3fd39c)
